@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="陳亮呈的個人介紹頁，分享我的興趣與專長。">
+  <title>陳亮呈｜個人介紹</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18302b;
+      --muted: #64746d;
+      --accent: #24745d;
+      --paper: #f5f7f2;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.7;
+    }
+    header {
+      min-height: 66vh;
+      display: grid;
+      place-items: center;
+      padding: 4rem 1.5rem;
+      text-align: center;
+      color: white;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255,255,255,.16), transparent 28%),
+        linear-gradient(135deg, #173f35, #24745d 58%, #83a88a);
+    }
+    .hero { max-width: 760px; }
+    .eyebrow {
+      display: inline-block;
+      padding: .35rem .9rem;
+      border: 1px solid rgba(255,255,255,.45);
+      border-radius: 999px;
+      font-size: .9rem;
+      letter-spacing: .12em;
+    }
+    h1 { margin: 1rem 0 .5rem; font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.15; }
+    .hero p { margin: 0; font-size: clamp(1rem, 2.5vw, 1.25rem); color: rgba(255,255,255,.88); }
+    nav { display: flex; justify-content: center; gap: 1.5rem; padding: 1rem; background: white; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 700; }
+    nav a:hover { text-decoration: underline; }
+    main { width: min(100% - 2rem, 920px); margin: 4rem auto; }
+    .intro { text-align: center; margin-bottom: 2.5rem; }
+    h2 { margin: 0 0 .6rem; font-size: 1.8rem; }
+    .intro p { color: var(--muted); margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+    .card {
+      padding: 2rem;
+      border: 1px solid #e4eae2;
+      border-radius: 1.25rem;
+      background: var(--card);
+      box-shadow: 0 12px 32px rgba(24,48,43,.06);
+    }
+    .icon { font-size: 2.3rem; }
+    .card h3 { margin: .7rem 0 .35rem; font-size: 1.35rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .closing {
+      margin-top: 1.5rem;
+      padding: 2rem;
+      border-radius: 1.25rem;
+      text-align: center;
+      background: #e6efe7;
+    }
+    .closing p { margin: .3rem 0 0; color: #52675b; }
+    footer { padding: 1.5rem; text-align: center; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 600px) {
+      header { min-height: 58vh; }
+      .cards { grid-template-columns: 1fr; }
+      main { margin: 2.5rem auto; }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="hero">
+      <span class="eyebrow">WELCOME TO MY PAGE</span>
+      <h1>陳亮呈</h1>
+      <p>喜歡運動，也熱愛料理。用熱情體驗生活的每一天。</p>
+    </div>
+  </header>
+
+  <nav aria-label="主要導覽">
+    <a href="#about">關於我</a>
+    <a href="#interests">興趣與專長</a>
+  </nav>
+
+  <main>
+    <section class="intro" id="about">
+      <h2>關於我</h2>
+      <p>嗨！我是陳亮呈，很高興透過這個頁面認識你。</p>
+    </section>
+
+    <section id="interests" aria-label="興趣與專長">
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🏀</div>
+          <h3>我的興趣｜打球</h3>
+          <p>享受球場上的節奏與團隊合作，在運動中活動身體、挑戰自己，也享受和朋友一起打球的樂趣。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍳</div>
+          <h3>我的專長｜煮飯</h3>
+          <p>喜歡自己動手煮飯，享受準備食材、料理到完成一道菜的過程，用美食分享生活中的小確幸。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <h2>生活就是不斷探索</h2>
+      <p>在球場上揮灑汗水，在廚房裡創造美味。</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> 陳亮呈 · 個人介紹</footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
