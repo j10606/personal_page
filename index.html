@@ -3,124 +3,170 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="陳亮呈的個人介紹頁，分享我的興趣與專長。">
-  <title>陳亮呈｜個人介紹</title>
+  <meta name="description" content="陳亮呈的個人生活介紹：看書、打球與煮飯。">
+  <title>陳亮呈｜我的日常生活</title>
   <style>
     :root {
-      color-scheme: light;
-      --ink: #18302b;
-      --muted: #64746d;
-      --accent: #24745d;
-      --paper: #f5f7f2;
-      --card: #ffffff;
+      --ink: #39352f;
+      --muted: #777064;
+      --accent: #8a6f50;
+      --paper: #f7f3eb;
+      --card: #fffdf8;
+      --line: #e9e1d4;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
       color: var(--ink);
       background: var(--paper);
-      line-height: 1.7;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.8;
     }
     header {
-      min-height: 66vh;
+      min-height: 62vh;
       display: grid;
       place-items: center;
       padding: 4rem 1.5rem;
       text-align: center;
-      color: white;
-      background:
-        radial-gradient(circle at 20% 20%, rgba(255,255,255,.16), transparent 28%),
-        linear-gradient(135deg, #173f35, #24745d 58%, #83a88a);
+      background: linear-gradient(135deg, #e8ddca, #f5eee2 55%, #d9c9ae);
     }
-    .hero { max-width: 760px; }
+    .hero { max-width: 720px; }
     .eyebrow {
       display: inline-block;
-      padding: .35rem .9rem;
-      border: 1px solid rgba(255,255,255,.45);
+      padding: .3rem .9rem;
+      border: 1px solid #b9a88e;
       border-radius: 999px;
-      font-size: .9rem;
+      color: #756247;
+      font-size: .85rem;
+      letter-spacing: .14em;
+    }
+    h1 {
+      margin: 1.1rem 0 .5rem;
+      font-family: Georgia, "Noto Serif TC", serif;
+      font-size: clamp(2.8rem, 8vw, 5rem);
       letter-spacing: .12em;
+      line-height: 1.2;
     }
-    h1 { margin: 1rem 0 .5rem; font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.15; }
-    .hero p { margin: 0; font-size: clamp(1rem, 2.5vw, 1.25rem); color: rgba(255,255,255,.88); }
-    nav { display: flex; justify-content: center; gap: 1.5rem; padding: 1rem; background: white; }
-    nav a { color: var(--accent); text-decoration: none; font-weight: 700; }
+    .hero p { margin: 0; color: #6f6659; font-size: 1.1rem; }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: .9rem 1rem;
+      background: rgba(255,253,248,.92);
+      border-bottom: 1px solid var(--line);
+    }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; }
     nav a:hover { text-decoration: underline; }
-    main { width: min(100% - 2rem, 920px); margin: 4rem auto; }
-    .intro { text-align: center; margin-bottom: 2.5rem; }
-    h2 { margin: 0 0 .6rem; font-size: 1.8rem; }
-    .intro p { color: var(--muted); margin: 0; }
-    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-    .card {
-      padding: 2rem;
-      border: 1px solid #e4eae2;
-      border-radius: 1.25rem;
-      background: var(--card);
-      box-shadow: 0 12px 32px rgba(24,48,43,.06);
-    }
-    .icon { font-size: 2.3rem; }
-    .card h3 { margin: .7rem 0 .35rem; font-size: 1.35rem; }
-    .card p { margin: 0; color: var(--muted); }
-    .closing {
-      margin-top: 1.5rem;
-      padding: 2rem;
-      border-radius: 1.25rem;
+    main { width: min(100% - 2rem, 960px); margin: 4rem auto; }
+    .section-heading { text-align: center; margin-bottom: 2rem; }
+    .section-heading h2 { margin: 0 0 .35rem; font-family: Georgia, "Noto Serif TC", serif; font-size: 2rem; }
+    .section-heading p { margin: 0; color: var(--muted); }
+    .about {
+      max-width: 720px;
+      margin: 0 auto 3.5rem;
+      padding: 1.8rem 2rem;
       text-align: center;
-      background: #e6efe7;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
     }
-    .closing p { margin: .3rem 0 0; color: #52675b; }
-    footer { padding: 1.5rem; text-align: center; color: var(--muted); font-size: .9rem; }
-    @media (max-width: 600px) {
-      header { min-height: 58vh; }
+    .about p { margin: 0; color: #665f54; }
+    .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+    .card {
+      padding: 1.7rem 1.5rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(77,61,39,.05);
+    }
+    .icon {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      background: #f0e8db;
+      font-size: 1.9rem;
+    }
+    .card h3 { margin: 1rem 0 .35rem; font-size: 1.25rem; }
+    .tag { color: var(--accent); font-size: .82rem; font-weight: 700; letter-spacing: .08em; }
+    .card p { margin: .5rem 0 0; color: var(--muted); font-size: .96rem; }
+    .quote {
+      margin-top: 2rem;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      border-radius: 18px;
+      background: #eae1d2;
+    }
+    .quote p { margin: 0; color: #665744; font-family: Georgia, "Noto Serif TC", serif; font-size: 1.2rem; }
+    footer { padding: 1.5rem; text-align: center; color: var(--muted); font-size: .88rem; }
+    @media (max-width: 720px) {
       .cards { grid-template-columns: 1fr; }
       main { margin: 2.5rem auto; }
+      .about { padding: 1.4rem; }
     }
   </style>
 </head>
 <body>
   <header id="top">
     <div class="hero">
-      <span class="eyebrow">WELCOME TO MY PAGE</span>
+      <span class="eyebrow">A LITTLE ABOUT MY EVERYDAY</span>
       <h1>陳亮呈</h1>
-      <p>喜歡運動，也熱愛料理。用熱情體驗生活的每一天。</p>
+      <p>平凡的日常，也有值得享受的小事。</p>
     </div>
   </header>
 
   <nav aria-label="主要導覽">
     <a href="#about">關於我</a>
-    <a href="#interests">興趣與專長</a>
+    <a href="#daily">我的日常</a>
   </nav>
 
   <main>
-    <section class="intro" id="about">
-      <h2>關於我</h2>
-      <p>嗨！我是陳亮呈，很高興透過這個頁面認識你。</p>
+    <section id="about">
+      <div class="section-heading">
+        <h2>關於我</h2>
+        <p>你好，很高興認識你！</p>
+      </div>
+      <div class="about">
+        <p>我是陳亮呈。我的生活由許多簡單的小事組成，像是找一本喜歡的書、和朋友一起打球，或是在廚房準備一頓飯。這些日常讓生活更充實，也帶來不同的樂趣。</p>
+      </div>
     </section>
 
-    <section id="interests" aria-label="興趣與專長">
+    <section id="daily">
+      <div class="section-heading">
+        <h2>我的日常生活</h2>
+        <p>喜歡的事，讓每一天都有自己的節奏。</p>
+      </div>
       <div class="cards">
         <article class="card">
+          <div class="icon" aria-hidden="true">📚</div>
+          <span class="tag">MY INTEREST</span>
+          <h3>看書</h3>
+          <p>享受閱讀帶來的平靜，在書本裡接觸不同的想法，也讓自己有機會慢下腳步、充實知識。</p>
+        </article>
+        <article class="card">
           <div class="icon" aria-hidden="true">🏀</div>
-          <h3>我的興趣｜打球</h3>
-          <p>享受球場上的節奏與團隊合作，在運動中活動身體、挑戰自己，也享受和朋友一起打球的樂趣。</p>
+          <span class="tag">MY INTEREST</span>
+          <h3>打球</h3>
+          <p>喜歡運動時流汗的感覺，享受和朋友一起打球、互相合作，在活動中保持活力。</p>
         </article>
         <article class="card">
           <div class="icon" aria-hidden="true">🍳</div>
-          <h3>我的專長｜煮飯</h3>
-          <p>喜歡自己動手煮飯，享受準備食材、料理到完成一道菜的過程，用美食分享生活中的小確幸。</p>
+          <span class="tag">MY SKILL</span>
+          <h3>煮飯</h3>
+          <p>喜歡親手準備食材、料理美食，從簡單的家常菜開始，享受把一道料理完成的成就感。</p>
         </article>
       </div>
     </section>
 
-    <section class="closing">
-      <h2>生活就是不斷探索</h2>
-      <p>在球場上揮灑汗水，在廚房裡創造美味。</p>
+    <section class="quote">
+      <p>「把平凡的日子，過成自己喜歡的樣子。」</p>
     </section>
   </main>
 
-  <footer>© <span id="year"></span> 陳亮呈 · 個人介紹</footer>
+  <footer>© <span id="year"></span> 陳亮呈 · 我的日常生活</footer>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
