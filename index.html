@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="陳亮呈的個人介紹：喜歡看書、打球，專長是煮飯。">
-  <title>陳亮呈｜走進我的生活</title>
+  <meta name="description" content="陳亮呈的個人介紹：打遊戲、看書、打球，專長是煮飯與社交。">
+  <title>陳亮呈｜夕陽下的生活日記</title>
   <style>
     :root {
-      --forest: #244b3d;
-      --leaf: #557b58;
-      --sage: #dce7d5;
-      --cream: #f6f4e9;
-      --ink: #26382f;
-      --muted: #68766a;
-      --card: #fffef9;
+      --ink: #382b36;
+      --muted: #766773;
+      --plum: #583d59;
+      --rose: #d77d70;
+      --gold: #e9b66f;
+      --cream: #fff7ed;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -25,111 +24,118 @@
       line-height: 1.8;
     }
     .hero {
-      position: relative;
-      min-height: 70vh;
+      min-height: 76vh;
       display: grid;
       place-items: center;
+      position: relative;
       overflow: hidden;
-      padding: 4rem 1.5rem 8rem;
+      padding: 4rem 1.5rem 7rem;
       text-align: center;
       color: white;
       background:
-        radial-gradient(circle at 76% 19%, rgba(255,244,190,.95) 0 4.5rem, rgba(255,244,190,.22) 4.6rem, transparent 9rem),
-        linear-gradient(180deg, #8db8bd 0%, #c8d9c7 54%, #e9e7c9 100%);
-    }
-    .hero::before, .hero::after {
-      content: "";
-      position: absolute;
-      left: -5%;
-      width: 110%;
-      pointer-events: none;
-    }
-    .hero::before {
-      bottom: 0;
-      height: 48%;
-      background: #789778;
-      clip-path: polygon(0 70%, 15% 28%, 28% 58%, 45% 10%, 61% 57%, 78% 24%, 100% 68%, 100% 100%, 0 100%);
+        linear-gradient(180deg, rgba(54,42,76,.08), rgba(67,40,61,.38)),
+        url("https://images.unsplash.com/photo-1472120435266-53107fd0c44a?auto=format&fit=crop&w=2000&q=85") center 55%/cover,
+        linear-gradient(145deg, #f6c27a, #d77d70 55%, #57415f);
     }
     .hero::after {
-      bottom: -1px;
-      height: 31%;
-      background: linear-gradient(120deg, #315d49, #527c57);
-      clip-path: polygon(0 42%, 18% 12%, 35% 50%, 52% 20%, 72% 55%, 88% 16%, 100% 39%, 100% 100%, 0 100%);
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 120px;
+      background: linear-gradient(transparent, var(--cream));
     }
-    .hero-content { position: relative; z-index: 1; max-width: 760px; text-shadow: 0 2px 12px rgba(28,55,43,.25); }
+    .hero-content { position: relative; z-index: 1; max-width: 780px; text-shadow: 0 3px 18px rgba(48,30,48,.45); }
     .eyebrow {
       display: inline-block;
       padding: .35rem 1rem;
       border: 1px solid rgba(255,255,255,.75);
       border-radius: 999px;
-      letter-spacing: .14em;
       font-size: .82rem;
+      letter-spacing: .15em;
     }
-    h1 { margin: 1rem 0 .4rem; font-size: clamp(2.8rem, 8vw, 5.2rem); letter-spacing: .13em; line-height: 1.2; }
+    h1 { margin: 1rem 0 .4rem; font-size: clamp(3rem, 9vw, 5.5rem); letter-spacing: .15em; line-height: 1.2; }
     .hero p { margin: 0; font-size: clamp(1rem, 2.5vw, 1.25rem); }
     nav {
-      position: relative;
-      z-index: 2;
+      position: sticky;
+      top: 0;
+      z-index: 5;
       display: flex;
       justify-content: center;
       gap: 2rem;
       padding: .85rem 1rem;
-      background: #fffef9;
-      box-shadow: 0 3px 14px rgba(38,56,47,.06);
+      background: rgba(255,247,237,.92);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 18px rgba(75,48,65,.08);
     }
-    nav a { color: var(--forest); text-decoration: none; font-weight: 700; }
-    nav a:hover { color: var(--leaf); text-decoration: underline; }
-    main { width: min(100% - 2rem, 1000px); margin: 4rem auto; }
-    .heading { margin-bottom: 1.8rem; text-align: center; }
-    .heading h2 { margin: 0; color: var(--forest); font-size: 2rem; }
-    .heading p { margin: .3rem 0 0; color: var(--muted); }
+    nav a { color: var(--plum); text-decoration: none; font-weight: 700; }
+    nav a:hover { color: #bd655e; }
+    main { width: min(100% - 2rem, 1040px); margin: 3.5rem auto; }
+    .section-heading { margin-bottom: 1.8rem; text-align: center; }
+    .section-heading h2 { margin: 0; color: var(--plum); font-size: 2rem; }
+    .section-heading p { margin: .25rem 0 0; color: var(--muted); }
     .about {
-      max-width: 760px;
+      max-width: 800px;
       margin: 0 auto 3.8rem;
-      padding: 1.8rem 2rem;
+      padding: 2rem;
       text-align: center;
-      background: var(--card);
-      border: 1px solid #e4e9dc;
+      background: #fffdf9;
+      border: 1px solid #f0dfd7;
       border-radius: 22px;
-      box-shadow: 0 10px 28px rgba(38,56,47,.06);
+      box-shadow: 0 12px 32px rgba(91,57,70,.07);
     }
     .about p { margin: 0; }
     .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
     .card {
-      padding: 1.7rem;
-      background: var(--card);
-      border: 1px solid #e4e9dc;
+      overflow: hidden;
+      background: #fffdf9;
+      border: 1px solid #f0dfd7;
       border-radius: 20px;
-      box-shadow: 0 10px 25px rgba(38,56,47,.055);
-      transition: transform .2s ease, box-shadow .2s ease;
+      box-shadow: 0 10px 28px rgba(91,57,70,.07);
+      transition: transform .2s ease;
     }
-    .card:hover { transform: translateY(-5px); box-shadow: 0 14px 30px rgba(38,56,47,.1); }
-    .icon {
+    .card:hover { transform: translateY(-5px); }
+    .card-top {
+      min-height: 112px;
       display: grid;
       place-items: center;
-      width: 60px;
-      height: 60px;
-      border-radius: 18px;
-      background: var(--sage);
-      font-size: 2rem;
+      background: linear-gradient(135deg, #f8d9b1, #e9a18a 55%, #aa7185);
+      font-size: 2.6rem;
     }
-    .tag { display: inline-block; margin-top: 1rem; color: var(--leaf); font-size: .78rem; font-weight: 800; letter-spacing: .1em; }
-    .card h3 { margin: .2rem 0 .4rem; font-size: 1.3rem; }
-    .card p { margin: 0; color: var(--muted); font-size: .96rem; }
+    .card-content { padding: 1.4rem 1.5rem 1.6rem; }
+    .tag { color: #b56b5d; font-size: .78rem; font-weight: 800; letter-spacing: .12em; }
+    .card h3 { margin: .2rem 0 .35rem; font-size: 1.28rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .skills { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin-top: 1.2rem; }
+    .skill {
+      padding: 1.6rem;
+      border: 1px solid #efdcd2;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #fffdf9, #fbe9dc);
+    }
+    .skill h3 { margin: 0 0 .3rem; color: var(--plum); }
+    .skill p { margin: 0; color: var(--muted); }
     .closing {
-      margin-top: 2rem;
-      padding: 2.2rem 1.5rem;
-      border-radius: 22px;
+      margin-top: 3rem;
+      min-height: 250px;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
       text-align: center;
       color: white;
-      background: linear-gradient(120deg, #315d49, #6d946a);
+      border-radius: 24px;
+      background:
+        linear-gradient(100deg, rgba(63,43,69,.72), rgba(174,94,91,.38)),
+        url("https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1600&q=85") center/cover,
+        linear-gradient(120deg, #6d526c, #dc9878);
     }
-    .closing p { margin: .25rem 0 0; color: #edf4e8; }
+    .closing h2 { margin: 0; font-size: clamp(1.6rem, 4vw, 2.3rem); }
+    .closing p { margin: .3rem 0 0; }
     footer { padding: 1.5rem; text-align: center; color: var(--muted); font-size: .9rem; }
     @media (max-width: 760px) {
-      .hero { min-height: 60vh; }
-      .cards { grid-template-columns: 1fr; }
+      .hero { min-height: 64vh; }
+      .cards, .skills { grid-template-columns: 1fr; }
       main { margin: 2.5rem auto; }
+      nav { gap: 1.1rem; font-size: .92rem; }
       .about { padding: 1.4rem; }
     }
   </style>
@@ -137,58 +143,84 @@
 <body>
   <header class="hero" id="top">
     <div class="hero-content">
-      <span class="eyebrow">HELLO, THIS IS MY WORLD</span>
+      <span class="eyebrow">A LITTLE SUNSET, A LITTLE ABOUT ME</span>
       <h1>陳亮呈</h1>
-      <p>喜歡探索生活，也喜歡走進大自然。</p>
+      <p>把喜歡的事放進生活，讓每一天都有自己的光。</p>
     </div>
   </header>
 
   <nav aria-label="主要導覽">
     <a href="#about">關於我</a>
-    <a href="#interests">興趣與專長</a>
+    <a href="#hobbies">我的興趣</a>
+    <a href="#skills">專長與能力</a>
   </nav>
 
   <main>
     <section id="about">
-      <div class="heading">
-        <h2>關於我</h2>
-        <p>在生活裡發現風景，在體驗中累積故事。</p>
+      <div class="section-heading">
+        <h2>夕陽時分，認識我</h2>
+        <p>你好！我是陳亮呈。</p>
       </div>
       <div class="about">
-        <p>你好，我是陳亮呈！我喜歡用自己的步調感受生活。平常會透過閱讀認識新事物，也喜歡和朋友一起打球、享受運動的活力；有空時也會走進廚房，親手準備一頓美味的料理。</p>
+        <p>我喜歡用不同方式享受生活。休閒時會打遊戲、看書，也喜歡和朋友一起打球；平常樂於與人交流、認識新朋友，也喜歡親自下廚煮飯。希望透過這個頁面，分享我的興趣與生活熱情。</p>
       </div>
     </section>
 
-    <section id="interests">
-      <div class="heading">
-        <h2>我的興趣與專長</h2>
-        <p>像戶外風景一樣，生活有不同的色彩。</p>
+    <section id="hobbies">
+      <div class="section-heading">
+        <h2>我的興趣</h2>
+        <p>像天空的晚霞一樣，生活有好多不同的顏色。</p>
       </div>
       <div class="cards">
         <article class="card">
-          <div class="icon" aria-hidden="true">📚</div>
-          <span class="tag">INTEREST</span>
-          <h3>看書</h3>
-          <p>喜歡在書本中探索不同世界，享受閱讀的安靜時光，也從故事與知識中獲得新的想法。</p>
+          <div class="card-top" aria-hidden="true">🎮</div>
+          <div class="card-content">
+            <span class="tag">HOBBY 01</span>
+            <h3>打遊戲</h3>
+            <p>喜歡享受遊戲帶來的挑戰與樂趣，也能和朋友組隊合作，在虛擬世界中探索不同冒險。</p>
+          </div>
         </article>
         <article class="card">
-          <div class="icon" aria-hidden="true">🏀</div>
-          <span class="tag">INTEREST</span>
-          <h3>打球</h3>
-          <p>喜歡在球場上活動筋骨、揮灑汗水，和朋友一起合作，感受運動帶來的快樂與活力。</p>
+          <div class="card-top" aria-hidden="true">📚</div>
+          <div class="card-content">
+            <span class="tag">HOBBY 02</span>
+            <h3>看書</h3>
+            <p>享受閱讀時的安靜時光，透過書本接觸新知識、不同觀點，讓自己的想法更加豐富。</p>
+          </div>
         </article>
         <article class="card">
-          <div class="icon" aria-hidden="true">🍳</div>
-          <span class="tag">MY SKILL</span>
-          <h3>煮飯</h3>
-          <p>享受準備食材和下廚的過程，喜歡把簡單的食材變成美味料理，和身邊的人分享。</p>
+          <div class="card-top" aria-hidden="true">🏀</div>
+          <div class="card-content">
+            <span class="tag">HOBBY 03</span>
+            <h3>打球</h3>
+            <p>喜歡運動流汗的感覺，享受球場上的團隊合作，在活動中保持活力與好心情。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" style="margin-top:4rem">
+      <div class="section-heading">
+        <h2>我的專長與能力</h2>
+        <p>用心做好每件事，也用真誠和大家相處。</p>
+      </div>
+      <div class="skills">
+        <article class="skill">
+          <h3>🍳 煮飯</h3>
+          <p>喜歡準備食材、動手料理，享受把簡單食材變成美味餐點的過程，也樂於和別人分享成果。</p>
+        </article>
+        <article class="skill">
+          <h3>🤝 社交能力</h3>
+          <p>樂於與人聊天互動，願意聆聽和分享，喜歡認識新朋友，建立自在友善的相處氣氛。</p>
         </article>
       </div>
     </section>
 
     <section class="closing">
-      <h2>享受每一段日常</h2>
-      <p>讀一本好書、打一場好球、煮一頓好飯，都是生活中的小風景。</p>
+      <div>
+        <h2>願每一天，都有美好的夕陽。</h2>
+        <p>做喜歡的事，遇見有趣的人，收藏生活中的小小風景。</p>
+      </div>
     </section>
   </main>
 
