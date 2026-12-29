@@ -44,7 +44,7 @@
       height: 120px;
       background: linear-gradient(transparent, var(--cream));
     }
-    .hero-content { position: relative; z-index: 1; max-width: 780px; text-shadow: 0 3px 18px rgba(48,30,48,.45); }
+    .hero-content { position: relative; z-index: 1; max-width: 900px; display: flex; align-items: center; justify-content: center; gap: 2rem; text-align: left; text-shadow: 0 3px 18px rgba(48,30,48,.45); }\n    .profile-photo { width: clamp(112px, 18vw, 190px); aspect-ratio: 1; flex: 0 0 auto; object-fit: cover; object-position: center; border-radius: 50%; border: 5px solid rgba(255,255,255,.9); box-shadow: 0 8px 30px rgba(42,25,42,.35); }\n    .hero-text { min-width: 0; }
     .eyebrow {
       display: inline-block;
       padding: .35rem 1rem;
@@ -132,7 +132,7 @@
     .closing p { margin: .3rem 0 0; }
     footer { padding: 1.5rem; text-align: center; color: var(--muted); font-size: .9rem; }
     @media (max-width: 760px) {
-      .hero { min-height: 64vh; }
+      .hero { min-height: 64vh; }\n      .hero-content { gap: 1rem; }\n      .profile-photo { width: clamp(88px, 25vw, 125px); border-width: 3px; }\n      h1 { font-size: clamp(2rem, 8vw, 3.2rem); letter-spacing: .08em; }
       .cards, .skills { grid-template-columns: 1fr; }
       main { margin: 2.5rem auto; }
       nav { gap: 1.1rem; font-size: .92rem; }
